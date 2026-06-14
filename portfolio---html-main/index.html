@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página inicial - Portfólio</title>
+    <!-- Biblioteca de ícones Font Awesome -->
+    <script src="https://kit.fontawesome.com/ab0239ae0d.js" crossorigin="anonymous"></script>
+    <!-- Folha de estilos principal do portfólio -->
+    <link rel="stylesheet" href="portifolio.css">
+    <!-- Script principal carregado após o HTML (defer) -->
+    <script src="portifolio.js" defer></script>
+</head>
+<body>
+    <!-- Barra de navegação com links para todas as páginas -->
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Apresentação</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+        </ul>
+    </nav>
+
+    <!-- Banner principal com apresentação pessoal e foto de perfil -->
+    <div id="banner">
+        <div>
+            <h2 id="oi">Olá!!</h2>
+            <!-- Título com efeito de digitação aplicado pelo JavaScript -->
+            <h1 id="tituloPrincipal">Me chamo luiza</h1>
+            <p id="corpoDoTexto">
+                Estudante de Sistemas de Informação apaixonada por tecnologia,
+                <br>
+                desenvolvimento e resolução de problemas.
+                <br>
+                Busco transformar conhecimento em soluções práticas,
+                <br>
+                sempre aprendendo e evoluindo na área de TI.
+            </p>
+            <br>
+            <!-- Botão de redirecionamento para a página Sobre -->
+            <button class="sobreBtn">
+                <a id="btnS" href="sobre.html">Sobre mim</a>
+            </button>
+            <br>
+            <br>
+            <a href="pdf/Luiza Souza Teixeira.pdf" download>
+            <button class="btn-download">
+                Download CV
+            </button>
+</a>
+        </div>
+        <!-- Foto de perfil circular -->
+        <img class="imagemDePerfil" src="imagens/IMG_20260423_011105_498.webp" alt="perfil" width="300px">
+    </div>
+
+    <!-- Título da seção de projetos recentes -->
+    <div id="tituloProjeto">
+        <h1>Projetos recentes</h1>
+    </div>
+
+    <!-- Carrossel de projetos com cards deslizáveis -->
+    <div class="projetos">
+        <div class="containerProjeto">
+            <!-- Cards de projetos — conteúdo a ser preenchido -->
+            <div id="card1">
+            <a href="https://github.com/lu-izah19/AppMusica---Swift.git">
+                <img id="imgP" src="" alt="">
+                <p>
+                    App Musica
+                    <br>
+                    Swift
+                    <br>
+                    2025
+                </p>
+            </a>
+        </div>
+        <div id="card2">
+            <a href="https://github.com/lu-izah19/SalarioMensal---Kotlin.git">
+                <img id="imgP" src="" alt="">
+                <p>
+                    App salário mensal
+                    <br>
+                    Kotlin
+                    <br>
+                    2025
+                </p>
+            </a>
+        </div>
+        <div id="card3">
+            <a href="https://github.com/lu-izah19/notas.git">
+                <img id="imgP" src="" alt="">
+                <p>
+                    App notas
+                    <br>
+                    Typescript
+                    <br>
+                    2025
+                </p>
+            </a>
+        </div>
+        <div id="card4">
+            <a href="https://github.com/lu-izah19/API-de-clima---html.git">
+                <img id="imgP" src="imagens/image.png" width="210px">
+                <p>
+                    Api de clima 
+                    <br>
+                    html
+                    <br>
+                    2025
+                </p>
+            </a>
+        </div>
+        </div>
+    </div>
+
+    <!-- Link para a página completa de projetos -->
+    <div id="verTodos">
+        <p>
+            <a href="projetos.html">Ver todos</a>
+        </p>
+    </div>
+    <br>
+
+    <!-- Rodapé com links e informações de contato -->
+    <div class="rodape">
+        <h2 id="quintoTitulo">Entre em contato por:</h2>
+        <p class="informacoesDeContato">
+            <a href="https://www.linkedin.com/in/luiza-souza-teixeira-4624b4312/">
+                <i class="fa-brands fa-linkedin"></i>
+                Linkedin
+            </a>
+        </p>
+        <p class="informacoesDeContato">
+            <a href="https://github.com/lu-izah19">
+                <i class="fa-brands fa-square-github"></i>
+                GitHub
+            </a>
+        </p>
+        <p class="informacoesDeContato">
+            <i class="fa-brands fa-square-whatsapp"></i>
+            +55 (31) 9940-5621
+        </p>
+        <p class="informacoesDeContato">
+            <i class="fa-solid fa-envelope"></i>
+            luiza.souza.t19@gmail.com
+        </p>
+    </div>
+</body>
+</html>
